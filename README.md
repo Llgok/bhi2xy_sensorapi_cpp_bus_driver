@@ -135,7 +135,7 @@ application.
 - `Deinit(true)` also requests deletion of the underlying I2C bus; use it only
   when the current object exclusively owns that bus.
 - The bridge does not add multi-task synchronization.
-- The bridge code is GPL-3.0. Official Bosch Sensortec files retain their
+- The bridge code is AGPL-3.0. Official Bosch Sensortec files retain their
   original license terms.
 
 Refer to the public headers and the official BHI2xy SensorAPI documentation

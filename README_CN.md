@@ -125,6 +125,6 @@ while (sensor.ProcessFifo()) {
 - `Deinit(false)` 仅释放当前对象使用的 I2C 设备。
 - `Deinit(true)` 还会请求删除底层 I2C 总线，仅应在当前对象独占总线时使用。
 - 桥接层默认不提供多任务并发保护。
-- 桥接代码采用 GPL-3.0，Bosch Sensortec 官方文件保留其原始许可条款。
+- 桥接代码采用 AGPL-3.0，Bosch Sensortec 官方文件保留其原始许可条款。
 
 详细 API 请查看公开头文件和 BHI2xy SensorAPI 官方文档。
