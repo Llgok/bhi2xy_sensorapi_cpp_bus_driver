@@ -1,8 +1,5 @@
 /*
  * @Description: BHI2xy SensorAPI 的 C++ I2C 桥接接口
- * @Author: LILYGO_L
- * @Date: 2026-07-15 23:18:00
- * @LastEditTime: 2026-11-09 10:05:08
  */
 #pragma once
 
